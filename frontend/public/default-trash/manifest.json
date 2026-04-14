@@ -1,0 +1,252 @@
+﻿[
+    {
+        "category":  "plastic",
+        "name":  "plastic1.jpg",
+        "url":  "/default-trash/plastic/plastic1.jpg"
+    },
+    {
+        "category":  "plastic",
+        "name":  "plastic10.jpg",
+        "url":  "/default-trash/plastic/plastic10.jpg"
+    },
+    {
+        "category":  "plastic",
+        "name":  "plastic100.jpg",
+        "url":  "/default-trash/plastic/plastic100.jpg"
+    },
+    {
+        "category":  "plastic",
+        "name":  "plastic101.jpg",
+        "url":  "/default-trash/plastic/plastic101.jpg"
+    },
+    {
+        "category":  "plastic",
+        "name":  "plastic102.jpg",
+        "url":  "/default-trash/plastic/plastic102.jpg"
+    },
+    {
+        "category":  "plastic",
+        "name":  "plastic103.jpg",
+        "url":  "/default-trash/plastic/plastic103.jpg"
+    },
+    {
+        "category":  "plastic",
+        "name":  "plastic104.jpg",
+        "url":  "/default-trash/plastic/plastic104.jpg"
+    },
+    {
+        "category":  "plastic",
+        "name":  "plastic105.jpg",
+        "url":  "/default-trash/plastic/plastic105.jpg"
+    },
+    {
+        "category":  "plastic",
+        "name":  "plastic106.jpg",
+        "url":  "/default-trash/plastic/plastic106.jpg"
+    },
+    {
+        "category":  "plastic",
+        "name":  "plastic107.jpg",
+        "url":  "/default-trash/plastic/plastic107.jpg"
+    },
+    {
+        "category":  "paper",
+        "name":  "paper1.jpg",
+        "url":  "/default-trash/paper/paper1.jpg"
+    },
+    {
+        "category":  "paper",
+        "name":  "paper10.jpg",
+        "url":  "/default-trash/paper/paper10.jpg"
+    },
+    {
+        "category":  "paper",
+        "name":  "paper100.jpg",
+        "url":  "/default-trash/paper/paper100.jpg"
+    },
+    {
+        "category":  "paper",
+        "name":  "paper101.jpg",
+        "url":  "/default-trash/paper/paper101.jpg"
+    },
+    {
+        "category":  "paper",
+        "name":  "paper102.jpg",
+        "url":  "/default-trash/paper/paper102.jpg"
+    },
+    {
+        "category":  "paper",
+        "name":  "paper103.jpg",
+        "url":  "/default-trash/paper/paper103.jpg"
+    },
+    {
+        "category":  "paper",
+        "name":  "paper104.jpg",
+        "url":  "/default-trash/paper/paper104.jpg"
+    },
+    {
+        "category":  "paper",
+        "name":  "paper105.jpg",
+        "url":  "/default-trash/paper/paper105.jpg"
+    },
+    {
+        "category":  "paper",
+        "name":  "paper106.jpg",
+        "url":  "/default-trash/paper/paper106.jpg"
+    },
+    {
+        "category":  "paper",
+        "name":  "paper107.jpg",
+        "url":  "/default-trash/paper/paper107.jpg"
+    },
+    {
+        "category":  "organic",
+        "name":  "organic_0001.jpg",
+        "url":  "/default-trash/organic/organic_0001.jpg"
+    },
+    {
+        "category":  "organic",
+        "name":  "organic_0002.jpg",
+        "url":  "/default-trash/organic/organic_0002.jpg"
+    },
+    {
+        "category":  "organic",
+        "name":  "organic_0003.jpg",
+        "url":  "/default-trash/organic/organic_0003.jpg"
+    },
+    {
+        "category":  "organic",
+        "name":  "organic_0004.jpg",
+        "url":  "/default-trash/organic/organic_0004.jpg"
+    },
+    {
+        "category":  "organic",
+        "name":  "organic_0005.jpg",
+        "url":  "/default-trash/organic/organic_0005.jpg"
+    },
+    {
+        "category":  "organic",
+        "name":  "organic_0006.jpg",
+        "url":  "/default-trash/organic/organic_0006.jpg"
+    },
+    {
+        "category":  "organic",
+        "name":  "organic_0007.jpg",
+        "url":  "/default-trash/organic/organic_0007.jpg"
+    },
+    {
+        "category":  "organic",
+        "name":  "organic_0008.jpg",
+        "url":  "/default-trash/organic/organic_0008.jpg"
+    },
+    {
+        "category":  "organic",
+        "name":  "organic_0009.jpg",
+        "url":  "/default-trash/organic/organic_0009.jpg"
+    },
+    {
+        "category":  "organic",
+        "name":  "organic_0010.jpg",
+        "url":  "/default-trash/organic/organic_0010.jpg"
+    },
+    {
+        "category":  "cardboard",
+        "name":  "cardboard1.jpg",
+        "url":  "/default-trash/cardboard/cardboard1.jpg"
+    },
+    {
+        "category":  "cardboard",
+        "name":  "cardboard10.jpg",
+        "url":  "/default-trash/cardboard/cardboard10.jpg"
+    },
+    {
+        "category":  "cardboard",
+        "name":  "cardboard100.jpg",
+        "url":  "/default-trash/cardboard/cardboard100.jpg"
+    },
+    {
+        "category":  "cardboard",
+        "name":  "cardboard101.jpg",
+        "url":  "/default-trash/cardboard/cardboard101.jpg"
+    },
+    {
+        "category":  "cardboard",
+        "name":  "cardboard102.jpg",
+        "url":  "/default-trash/cardboard/cardboard102.jpg"
+    },
+    {
+        "category":  "cardboard",
+        "name":  "cardboard103.jpg",
+        "url":  "/default-trash/cardboard/cardboard103.jpg"
+    },
+    {
+        "category":  "cardboard",
+        "name":  "cardboard104.jpg",
+        "url":  "/default-trash/cardboard/cardboard104.jpg"
+    },
+    {
+        "category":  "cardboard",
+        "name":  "cardboard105.jpg",
+        "url":  "/default-trash/cardboard/cardboard105.jpg"
+    },
+    {
+        "category":  "cardboard",
+        "name":  "cardboard106.jpg",
+        "url":  "/default-trash/cardboard/cardboard106.jpg"
+    },
+    {
+        "category":  "cardboard",
+        "name":  "cardboard107.jpg",
+        "url":  "/default-trash/cardboard/cardboard107.jpg"
+    },
+    {
+        "category":  "metal",
+        "name":  "metal1.jpg",
+        "url":  "/default-trash/metal/metal1.jpg"
+    },
+    {
+        "category":  "metal",
+        "name":  "metal10.jpg",
+        "url":  "/default-trash/metal/metal10.jpg"
+    },
+    {
+        "category":  "metal",
+        "name":  "metal100.jpg",
+        "url":  "/default-trash/metal/metal100.jpg"
+    },
+    {
+        "category":  "metal",
+        "name":  "metal101.jpg",
+        "url":  "/default-trash/metal/metal101.jpg"
+    },
+    {
+        "category":  "metal",
+        "name":  "metal102.jpg",
+        "url":  "/default-trash/metal/metal102.jpg"
+    },
+    {
+        "category":  "metal",
+        "name":  "metal103.jpg",
+        "url":  "/default-trash/metal/metal103.jpg"
+    },
+    {
+        "category":  "metal",
+        "name":  "metal104.jpg",
+        "url":  "/default-trash/metal/metal104.jpg"
+    },
+    {
+        "category":  "metal",
+        "name":  "metal105.jpg",
+        "url":  "/default-trash/metal/metal105.jpg"
+    },
+    {
+        "category":  "metal",
+        "name":  "metal106.jpg",
+        "url":  "/default-trash/metal/metal106.jpg"
+    },
+    {
+        "category":  "metal",
+        "name":  "metal107.jpg",
+        "url":  "/default-trash/metal/metal107.jpg"
+    }
+]
