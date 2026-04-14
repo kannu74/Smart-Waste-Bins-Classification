@@ -1,0 +1,14 @@
+fastapi==0.115.6
+uvicorn==0.34.0
+python-multipart==0.0.20
+numpy==1.26.4
+tensorflow==2.18.0
+keras==3.7.0
+pillow==11.0.0
+h5py==3.12.1
+supabase==2.11.0
+python-jose==3.3.0
+passlib==1.7.4
+ollama==0.4.7
+torch==2.5.1
+torchvision==0.20.1
